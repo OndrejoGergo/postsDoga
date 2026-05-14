@@ -38,7 +38,7 @@ app.delete("/posts/:id", (req, res) => {
         return res.status(404).json({error: "Poszt nem található"})
     }    
     db.deletePost(+req.params.id)
-    res.status(204)
+    res.status(204).send()
 })
 
 app.listen(PORT, () => {
